@@ -1,6 +1,7 @@
 # Le Wiki de mon projet chef d'œuvre
 ## Pitch du projet
-Quoi (problème)pour qui (utilisateurs) comment (solution).
+Application de calcul trajet pour PMR en précisant l'accées (........................=)
+Quoi (problème : Accées )pour qui (utilisateurs : PMR) comment (solution :Lister les stations accecibles).
 Quoi (besoins) pour qui (rôles) comment (réponses aux besoins).
 Objectif : résumer tout ça en quelques phrases synthétiques (4/5 phrases).
 
