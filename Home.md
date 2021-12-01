@@ -2,8 +2,8 @@
 ***
 
 ## Pitch du projet
-Application  calculateur d'itinéraires pour PMR  (........................) <br>
-(problème : Eviter toutes les stations inadaptées ) 
+Application  calculateur d'itinéraires pour PMR .<br>
+(Problème : Eviter toutes les stations inadaptées ).<br>
 --Lister toutes  les stations accessibles).
 
 Objectif : résumer tout ça en quelques phrases synthétiques (4/5 phrases).
