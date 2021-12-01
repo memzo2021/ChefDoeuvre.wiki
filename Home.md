@@ -2,7 +2,7 @@
 ***
 
 ## Pitch du projet
-Application  calculateur d'itinéraires pour PMR  (........................)
+Application  calculateur d'itinéraires pour PMR  (........................) <br>
 (problème : Eviter toutes les stations inadaptées ) 
 --Lister toutes  les stations accessibles).
 
