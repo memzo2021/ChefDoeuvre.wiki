@@ -2,16 +2,16 @@
 ***
 
 ## Pitch du projet
-Application  calculateur d'itinéraires pour PMR .<br>
-Problème : Eviter toutes les stations inadaptées.<br>
-Lister toutes  les stations accessibles.
+Application pour  calculateur les itinéraires accessibles des stations de transport pour PMR .<br>
+Problème : Eviter toutes les stations inadaptées grâce aux résultats obtenus du calculateur de l'apps.<br>
+Référencer  toutes  les stations accessibles  en fonction de la mobilité  des  UFR , PMR ou porteuses d'un handicap, visuel, auditif ou mental.
 
 Objectif : résumer tout ça en quelques phrases synthétiques (4/5 phrases).
 
 ## Les utilisateurs de mon application
-Personnes à mobilité réduite (PMR) et notamment aux utilisateurs de fauteuil roulant (UFR) ,personnes mal ou non-voyantes, sourds ou malentendants, personnes âgées, fragiles.
+Personnes à mobilité réduite (PMR) et notamment aux utilisateurs de fauteuil roulant (UFR) ,personnes mal ou non-voyantes, sourds ou malentendants, personnes âgées, fragiles et femmes enceintes.
 Les utilisateurs : Créent des comptes se connectent et recherchent les itinéraires adaptés ,ils peuvent laisser des commentaires sur le site pour partager leurs expériences.
-L'administrateur : Selon le cas modifie la liste des stations (Ajout || suppression)
+L'administrateur : Selon le cas modifie , ajoute ou supprimer la liste 
 
 ## Identifier les principales fonctionnalités
 A ajouter dans le "dashbord" du repository. 
