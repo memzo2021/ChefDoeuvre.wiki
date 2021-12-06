@@ -16,8 +16,8 @@ Les utilisateurs : Créent des comptes se connectent et recherchent les itinéra
 L'administrateur : Selon le cas modifie , ajoute ou supprimer la liste 
 
 
-## Identifier les principales fonctionnalités
-<p style="color: blue">[A ajouter dans le "dashbord" du repository].</p> <br>
+## Identifier les principales fonctionnalités 
+<p style="color: blue"[A ajouter dans le "dashbord" du repository].></p> <br>
 <li>En tant que utilisateur: Je peux créer un compte je peux me connecter</li> <br>
 <li>En tant qu'administrateur : Je peux mettre à jour.</li><br>
 
