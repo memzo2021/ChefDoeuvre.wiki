@@ -11,7 +11,7 @@ Référencer  toutes  les stations accessibles  en fonction de la mobilité  des
 Objectif : résumer tout ça en quelques phrases synthétiques (4/5 phrases).
 
 ## Les utilisateurs de mon application
-Personnes à mobilité réduite  <b>(PMR) </b> et notamment aux utilisateurs de fauteuil roulant <b> (UFR) </b>,personnes mal ou non-voyantes, sourds ou malentendants, personnes âgées, fragiles et femmes enceintes.
+Personnes à mobilité réduite  <b>(PMR) </b> et notamment aux utilisateurs de fauteuil roulant <b> (UFR) </b>,personnes mal ou non-voyantes, sourds ou malentendants, personnes âgées, fragiles et femmes enceintes.<br>
 Les utilisateurs : Créent des comptes se connectent et recherchent les itinéraires adaptés ,ils peuvent laisser des commentaires sur le site pour partager leurs expériences.
 L'administrateur : Selon le cas modifie , ajoute ou supprimer la liste 
 
