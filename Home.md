@@ -16,4 +16,5 @@ Les utilisateurs : Créent des comptes se connectent et recherchent les itinéra
 L'administrateur : Selon le cas modifie , ajoute ou supprimer la liste 
 
 ## Identifier les principales fonctionnalités
-A ajouter dans le "dashbord" du repository. 
+A ajouter dans le "dashbord" du repository. <br>
+En tant que
