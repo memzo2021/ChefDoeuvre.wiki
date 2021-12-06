@@ -5,7 +5,7 @@
 
 
 Application pour  calculateur les itinéraires accessibles des stations de transport pour PMR .<br>
-Problème : Eviter toutes les stations inadaptées grâce aux résultats obtenus du calculateur de l'apps.<br>
+Solution : Eviter toutes les stations inadaptées grâce aux résultats obtenus du calculateur de l'apps.<br>
 Référencer  toutes  les stations accessibles  en fonction de la mobilité  des  UFR , PMR ou porteuses d'un handicap, visuel, auditif ou mental.
 
 Objectif : résumer tout ça en quelques phrases synthétiques (4/5 phrases).
