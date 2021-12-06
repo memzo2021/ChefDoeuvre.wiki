@@ -15,8 +15,10 @@ Personnes à mobilité réduite  <b>(PMR) </b> et notamment aux utilisateurs de 
 Les utilisateurs : Créent des comptes se connectent et recherchent les itinéraires adaptés ,ils peuvent laisser des commentaires sur le site pour partager leurs expériences. <br>
 L'administrateur : Selon le cas modifie , ajoute ou supprimer la liste 
 
+
 ## Identifier les principales fonctionnalités
 A ajouter dans le "dashbord" du repository. <br>
-En tant que utilisateur: Je peux créer un compte je peux me connecter <br>
-En tant qu'administrateur : Je peux mettre à jour
+<li>En tant que utilisateur: Je peux créer un compte je peux me connecter</li> <br>
+En tant qu'administrateur : Je peux mettre à jour.
+
  
