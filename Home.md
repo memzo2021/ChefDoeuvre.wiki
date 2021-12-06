@@ -17,4 +17,4 @@ L'administrateur : Selon le cas modifie , ajoute ou supprimer la liste
 
 ## Identifier les principales fonctionnalités
 A ajouter dans le "dashbord" du repository. <br>
-En tant que
+En tant que utilisateur: Je peux créer un compte
