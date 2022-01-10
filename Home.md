@@ -1,7 +1,6 @@
 # Le Wiki de mon projet chef d'œuvre:
 ***
- ## Pitch du projet [<em>Quel est le besoin ou le problème non satisfait ? Quelle est la solution que je veux apporter ? </em>]
-(Accessibilité des réseaux de transports et sur la disponibilité des ascenseurs pour les PMR).
+ ##  Faire un bon Pitch du projet .
 
 
 Application pour  calculateur les itinéraires accessibles des stations de transport pour PMR .<br>
