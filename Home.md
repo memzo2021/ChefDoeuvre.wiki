@@ -18,7 +18,7 @@ Messages important à mettre en avant:
 - Créer un compte :visiteur
 - S'authentifier : visiteur
 - Consulter le blog: le visiteur
--Créer un compte administrateur :administrateur  
+- Créer un compte administrateur :administrateur  
 
 
 ## Cas d'utilisation
