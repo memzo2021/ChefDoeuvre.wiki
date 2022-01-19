@@ -12,12 +12,12 @@ Messages important à mettre en avant:
 
 ## Public, type d'utilisateur ,personae
 - Visiteur/Anonyme/Internaute :identifie les utilisateurs qui ne sont pas authentifiés 
-- Administrateur : celui qui administre l'application(gérer les comptes utilisateurs, les stations   ,modifier ,ajouter et supprimer )
+- Administrateur : celui qui administre l'application(gérer les comptes utilisateurs, les stations de métro   ,modifier ,ajouter et supprimer )
 
 ## Principales fonctionnalités
-- Créer un compte :visiteurs
-- S'authentifier : visiteurs
-- Consulter le blog: les visiteurs
+- Créer un compte :visiteur
+- S'authentifier : visiteur
+- Consulter le blog: le visiteur
 -Créer un compte administrateur :administrateur  
 
 
