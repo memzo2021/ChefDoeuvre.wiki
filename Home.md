@@ -12,16 +12,12 @@ Messages important à mettre en avant:
 
 ## Public, type d'utilisateur ,personae
 - Visiteur/Anonyme/Internaute :identifie les utilisateurs qui ne sont pas authentifiés 
-- Comptable : qu'il soit interne ou externe ,qu'il soit le chef d'entreprise lui-même
-- Client : c'est celui qui paye, qui s'abonne à la plateforme
-- Administrateur : celui qui administre la plateforme(gérer les comptes utilisateurs ,modifier les tarifs )
+- Administrateur : celui qui administre l'application(gérer les comptes utilisateurs, les stations   ,modifier ,ajouter et supprimer )
 
 ## Principales fonctionnalités
-- Créer un compte :seulement les clients (entrepreneurs)
-- S'authentifier : les clients et les comptables
-- Consulter les offres d'emploi: les visiteurs
-- Consulter des informations sur l'entreprise :visiteurs
-- Consulter les informations sur les tarifs(pricing): visiteurs
+- Créer un compte :visiteurs
+- S'authentifier : visiteurs
+- Consulter le blog: les visiteurs
 -Créer un compte administrateur :administrateur  
 
 
