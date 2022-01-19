@@ -2,9 +2,7 @@
 [CENTRALISER LES INFOS DU CHEF DOEUVRE]
 #kISS 
 ## Résumé du projet
-Kiss est une app  de comptabilité à destinations des TPE (Très petites Entreprises) et des PME(petites et moyennes Entreprises).En tant que produit l'application vise les chefs d'entreprises (ce sont eux qui payent), en tant qu'outil pour les TPE les chefs d'entreprises eux mêmes peuvent suivre la compta ,dans les PME par contre l'utilisateur peut être un comptable interne ou externe à l'entreprise selon sa taille.
-Application SaaS (Software as a Service) qui est proposée par abonnement .
-
+ 
 ## Benchmark , étude de la concurrence 
 Messages important à mettre en avant:
 - s'intéresse à l'existant 
