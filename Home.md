@@ -2,7 +2,7 @@
 ## HANDI'ACCES
 ## Résumé du projet
  
-## Benchmark , étude de la concurrence 
+## Benchmark , (étude comparative) , étude de la concurrence 
 Messages important à mettre en avant:
 - s'intéresse à l'existant 
 - D'essayer de faire mieux ,plus performant ,moins cher ,plus accessible, de proposer des fonctionnalités absentes des concurrents
