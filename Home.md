@@ -1,6 +1,5 @@
  
-[CENTRALISER LES INFOS DU CHEF DOEUVRE]
-#kISS 
+## HANDI'ACCES
 ## Résumé du projet
  
 ## Benchmark , étude de la concurrence 
