@@ -23,6 +23,13 @@ Messages important à mettre en avant:
 
 ## Cas d'utilisation
 Diagramme  UML à produire .Pas seulement réaliser les schémas/diagrammes mais les expliquer ,à l'oral et à l'écrit dans le dossier projet .Etapes ,les choses ne sont pas dans n'importe quel ordre, définir...
+Un acteur est une entité extérieur au système modélisé, et qui interagit directement avec lui
+Un acteur correspond à un rôle pas à une personne physique
+* Les acteurs peuvent être 👎 
+1. Les utilisateurs du système
+2. Des logiciels déjà disponible à intégrer dans le projet 
+3. Des systèmes informatiques externes au système mais qui réagissent avec lui
+4. Tout élément extérieur au système et avec lequel il interagit
 
 
 ## Zoning
